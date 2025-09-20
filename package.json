@@ -1,0 +1,14 @@
+{
+    "name": "myip",
+    "version": "0.0.1",
+    "scripts": {
+        "start": "node app.js"
+    },
+    "dependencies": {
+        "express": "^5.1.0"
+    },
+    "repository": {},
+    "engines": {
+        "node": "18.x"
+    }
+}
